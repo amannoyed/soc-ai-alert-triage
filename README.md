@@ -137,3 +137,11 @@ behavioral baselines, per-entity correlation with evidence-based
 confidence, no fabricated events on parse failure, and a supervised model
 whose labels are genuine analyst decisions. Every shortcut the old version
 took is documented in the git history, not hidden.
+
+---
+
+## Security & responsible use
+
+- This is a portfolio project. The demo simulator is labeled **SIMULATED** and the bundled training baseline is synthetic data — neither is real telemetry.
+- Point the watch folder or log upload only at logs you are authorized to analyze. Do not commit real logs, credentials, or API keys; `ABUSEIPDB_API_KEY` belongs in Streamlit secrets or an environment variable.
+- Scores are decision support for an analyst, not verdicts. The anomaly model measures deviation from a benign baseline and can be wrong in both directions — confirm before acting on an alert.
